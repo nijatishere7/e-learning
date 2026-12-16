@@ -1,79 +1,60 @@
-# Skillpath | E-learning Landing Page
+# Skillpath
 
-A modern and responsive e-learning landing page built with **React**, **Vite**, and **Tailwind CSS v4**.  
-The project focuses on clean UI, smooth user experience, and engaging scroll-based animations.
+Responsive online-course landing page with course cards, a testimonial slider and an FAQ accordion.
 
-## Features
+## Project Overview
 
-- Responsive landing page design
-- Smooth entrance animations
-- Modern and clean UI
-- Reusable component-based structure
-- FAQ, testimonials, courses, and benefits sections
-- Fast development setup with Vite
+**Skillpath** is a front-end website for a design and development course platform. Visitors read the platform's benefits, browse six courses, see student testimonials and get answers in an FAQ section.
+
+This project was designed and developed end-to-end, including the page layout, reusable React components, the content data file and the scroll animations.
 
 ## Tech Stack
 
-- **React 18**
-- **Vite**
-- **Tailwind CSS v4**
-- **Motion**
-- **Swiper**
-- **Remix Icon**
+### Frontend
+- React 18
+- Vite
+- Tailwind CSS v4
+- Motion (scroll animations)
+- Swiper
+- Remix Icon
 
-## Animations
+### Hosting
+- Vercel
 
-This project uses reusable animation variants for a smoother and more engaging interface.
+## How It Works
 
-Included animation utilities:
+1. Benefits, courses, FAQ items and footer links come from `src/constant/data.js`.
+2. Testimonials run in a Swiper slider; the FAQ opens one answer at a time.
+3. Shared Motion variants in `src/motion/animation.js` animate each section into view.
 
-- `staggerContainer`
-- `fadeIn`
-- `fadeInUp`
+## Platform Features
 
-These variants help create a clean and modern reveal effect across sections and components.
-
-## Pages / Sections
-
-The landing page includes:
-
-- Header
+### Course Content
 - Hero section
-- Benefits section
-- Courses section
-- Testimonials section
-- FAQ section
-- Footer
+- Six benefits (flexible schedule, expert instruction, practical projects and more)
+- Six course cards: Web Design, Mobile App Development, Front-End, UI/UX, Graphic Design, Advanced JavaScript
+- Testimonials slider
+- FAQ accordion (first question open by default)
 
-## Design Goals
+### Layout & Motion
+- Responsive header with a mobile menu
+- Reusable `Title` component for section headings
+- `whileInView` animations on every section
 
-- Build a visually appealing education landing page
-- Keep the layout clean and user-friendly
-- Improve interaction with subtle animations
-- Maintain reusable and scalable component structure
+## Main Pages
 
-## Dependencies
+### Home (single page)
+- Header → Hero → Benefits → Courses → Testimonials → FAQ → Footer
 
-Main packages used in this project:
+## Quick Start
 
-- `react`
-- `react-dom`
-- `vite`
-- `tailwindcss`
-- `@tailwindcss/vite`
-- `motion`
-- `swiper`
-- `@remixicon/react`
+Requires **Node.js 20+**.
 
-## Future Improvements
-
-- Add dark mode
-- Add course filtering
-- Improve accessibility
-- Add backend integration for forms
-- Add more interactive sections
+```powershell
+npm install
+npm run dev              # http://localhost:5173
+```
 
 ## Author
 
-**Nicat Allahverdiyev**
-
+**Nijat Allahverdiyev** — Full Stack Developer
